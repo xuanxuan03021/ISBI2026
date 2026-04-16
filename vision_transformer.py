@@ -619,7 +619,7 @@ class Attention(nn.Module):
             return x, attn
         return x
 
-# Attention = BigBirdOptimizedAttention
+Attention = BigBirdOptimizedAttention
 
 class LayerScale(nn.Module):
     def __init__(
